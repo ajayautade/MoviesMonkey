@@ -1,5 +1,8 @@
 # 🎬 Movies Monkey
 
+> **Write-up:** [how this project is built, decision by decision](https://ajayautade.com/projects/moviesmonkey) · **Related:** [One Helm chart, two environments: dev and prod values, and the lines I'd change](https://ajayautade.com/blog/helm-chart-dev-prod-values) · [Prometheus and Grafana with Docker Compose, and the alerts that could never fire](https://ajayautade.com/blog/prometheus-grafana-docker-compose-alerts)
+
+
 [![CI](https://github.com/ajayautade/MoviesMonkey/actions/workflows/ci.yml/badge.svg)](https://github.com/ajayautade/MoviesMonkey/actions/workflows/ci.yml)
 [![CD](https://github.com/ajayautade/MoviesMonkey/actions/workflows/cd.yml/badge.svg)](https://github.com/ajayautade/MoviesMonkey/actions/workflows/cd.yml)
 [![Docker Image](https://img.shields.io/docker/image-size/ajayautade/moviemonkey/latest?label=Docker%20Image)](https://hub.docker.com/r/ajayautade/moviemonkey)
